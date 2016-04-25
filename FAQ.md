@@ -1,7 +1,4 @@
 
-    
-      <div class="container" id="faq">
-		<div class="rightbar">
 			<h3 >Youtube instructional videos</h3>
 				<div><iframe width="300" height="200" src="https://www.youtube.com/embed/6Q8qFsO15X4" frameborder="0" allowfullscreen></iframe></div>
 				<div><iframe width="300" height="200" src="https://www.youtube.com/embed/Lmq9mtwW8eM?list=PLmydcPic21jSqr1UC_RXazEQJgasYPfZW" frameborder="0" allowfullscreen></iframe></div>
@@ -75,7 +72,7 @@
 		<h4>Coming Soon!</h4>
 		 </section>
 		 		
-	</div>	
+
 
 
 
