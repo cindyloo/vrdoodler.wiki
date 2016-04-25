@@ -1,79 +1,4 @@
-<!DOCTYPE html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <!-- The above 3 meta tags *must* come first in the head; any other head content must come *after* these tags -->
-    <meta name="description" content="VRDoodler">
-    <meta name="author" content="Cindy Bishop">
-    <link rel="icon" href="../../favicon.ico">
-	<link href='https://fonts.googleapis.com/css?family=Oswald:400,300,700' rel='stylesheet' type='text/css'>
-    <title>FAQ for VRDoodler-beta !!!</title>
 
-    <!-- Bootstrap core CSS -->
-    <link href="css/bootstrap.min.css" rel="stylesheet">
-	<script>
-	// Opera 8.0+ (UA detection to detect Blink/v8-powered Opera)
-	isOpera = !!window.opera || navigator.userAgent.indexOf(' OPR/') >= 0;
-	// Firefox 1.0+
-	isFirefox = typeof InstallTrigger !== 'undefined';
-	// At least Safari 3+: "[object HTMLElementConstructor]"
-	isSafari = Object.prototype.toString.call(window.HTMLElement).indexOf('Constructor') > 0;
-	// At least IE6
-	isIE = /*@cc_on!@*/false || !!document.documentMode;
-	// Edge 20+
-	isEdge = !isIE && !!window.StyleMedia;
-	// Chrome 1+
-	isChrome = !!window.chrome && !!window.chrome.webstore;
-	// Blink engine detection
-	isBlink = (isChrome || isOpera) && !!window.CSS;
-	
-	if(isChrome || isFirefox){
-	   // is Google Chrome on IOS
-	} else { 
-	  alert("VRDoodler requires Chrome or FF");
-	 } 
-	  
-	</script>
-
-
-<script>
-  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
-  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
-
-  ga('create', 'UA-75274623-1', 'auto');
-  ga('send', 'pageview');
-
-</script>
-  
-    <link href="css/starter-template.css" rel="stylesheet">
-
-
-
-  </head>
-
-  <body>
-
-    <nav class="navbar navbar-inverse navbar-fixed-top">
-   
-      <div class="container">
-        <div class="navbar-header">
-          <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar" aria-expanded="false" aria-controls="navbar">
-            <span class="sr-only">Toggle navigation</span>
-            <span class="icon-bar"></span>
-            <span class="icon-bar"></span>
-            <span class="icon-bar"></span>
-          </button>
-          <a class="navbar-brand" href="index.html"></a>
-        </div>
-        
-      </div>
-    </nav>
-    
-    
     
       <div class="container" id="faq">
 		<div class="rightbar">
@@ -153,14 +78,4 @@
 	</div>	
 
 
-    <!-- Bootstrap core JavaScript
-    ================================================== -->
-    <!-- Placed at the end of the document so the pages load faster -->
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.3/jquery.min.js"></script>
-    <script>window.jQuery || document.write('<script src="../../assets/js/vendor/jquery.min.js"><\/script>')</script>
-    <script src="../../dist/js/bootstrap.min.js"></script>
-    <!-- IE10 viewport hack for Surface/desktop Windows 8 bug -->
-    <script src="../../assets/js/ie10-viewport-bug-workaround.js"></script>
-  </body>
-</html>
 
